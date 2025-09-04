@@ -1,0 +1,2 @@
+# cypress_training
+手を動かしながらCypressを学べるWebアプリケーションです
